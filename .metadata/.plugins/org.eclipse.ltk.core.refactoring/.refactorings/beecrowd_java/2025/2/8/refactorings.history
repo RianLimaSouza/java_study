@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename package &apos;beecrowd_java&apos; to &apos;exerbee&apos;&#x0D;&#x0A;- Original project: &apos;beecrowd_java&apos;&#x0D;&#x0A;- Original element: &apos;beecrowd_java/src/beecrowd_java&apos;&#x0D;&#x0A;- Renamed element: &apos;beecrowd_java/src/exerbee&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename package &apos;beecrowd_java&apos;" flags="589830" hierarchical="false" id="org.eclipse.jdt.ui.rename.package" input="/src&lt;beecrowd_java" name="exerbee" qualified="false" references="true" stamp="1739960916432" textual="false" version="1.0"/>
+</session>
