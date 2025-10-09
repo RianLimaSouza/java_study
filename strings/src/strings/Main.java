@@ -1,0 +1,42 @@
+// formata: toLowerCase(), toUpperCase(), trim()
+// Recortar: substring(inicio), substring(inicio, fim)
+// substituir: replace(char, char), replace(string, string)
+// Buscar: IndexOf, LastIndexOf
+// str.Split(" ")
+
+package strings;
+
+public class Main {
+	public static void main(String[] args) {
+		String original = "abcde FGHIJ ABC abc DEFG      ";
+		
+		
+		String s01 = original.toLowerCase(); // teste do parâmetro toLowerCase, com intenção de deixar todas as letras minusculas
+		String s02 = original.toUpperCase(); // teste do parâmetro toUpperCase, com intenção de deixar todas as letras maíusculas
+		String s03 = original.trim();
+		String s04 = original.substring(2);
+		String s05 = original.substring(3, 9);
+		String s06 = original.replace('a', 'x');
+		int i = original.indexOf("bc");
+		int j = original.lastIndexOf("bc");
+		
+		System.out.println("Original: -" + original + "-");
+		System.out.println("toLowerCase: -"+ s01 + "-");
+		System.out.println("toUpperCase: -"+ s02 + "-");
+		System.out.println("trim: -" + s03 + "-");
+		System.out.println("substring(2): -" + s04 + "-");
+		System.out.println("substring(3, 9): -" + s05 + "-");
+		System.out.println("replace('a','x'): - " + s06 + "-");
+		System.out.println("Index of bc: -" + i);
+		System.out.println("Last Index of bc: -" + j);
+		
+		
+		
+		String testSplit = "potato apple lemon";
+		
+		String[] vect = testSplit.split(" ");
+		System.out.println(vect[0]);
+		System.out.println(vect[1]);
+		System.out.println(vect[2]);
+	}
+}
